@@ -17,7 +17,7 @@
       </require>
       <macros extract="./macros" compat="1"/>
       <statistics extract="./statistics" compat="1"/>
-      <info href="https://raw.githubusercontent.com/b3703fv/gated/refs/heads/master/.github/logs/1-0-0.changes" />
+      <info href="https://raw.githubusercontent.com/b3703fv/gated/refs/heads/main/.github/logs/1-0-0.changes" />
   </version>
   <version major="1" minor="0" patch="0" platform="posix" minimal="-" arch="x64">
       <archive href="https://github.com/b3703fv/gated/releases/download/1-0-0/gated-1-0-0-posix-x64.zip" extract="."/>
@@ -35,6 +35,6 @@
       </require>
       <macros extract="./macros" compat="1"/>
       <statistics extract="./statistics" compat="1"/>
-      <info href="https://raw.githubusercontent.com/b3703fv/gated/refs/heads/master/.github/logs/1-0-0.changes" />
+      <info href="https://raw.githubusercontent.com/b3703fv/gated/refs/heads/main/.github/logs/1-0-0.changes" />
   </version>
 </repository>
