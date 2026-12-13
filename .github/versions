@@ -1,0 +1,40 @@
+<repository>
+  <!-- 1.0.0 -->
+  <version major="1" minor="0" patch="0" platform="windows" minimal="7" arch="x64">
+      <archive href="https://github.com/b3703fv/gated/releases/download/1-0-0/gated-1-0-0-win-x64.zip" extract="."/>
+      <msi href="https://github.com/b3703fv/gated/releases/download/1-0-0/gated-1-0-0-win-x64.msi" extract="."/>
+      <require type="package" name="python" major="3" minor="13" override_if_exist="false" href="https://github.com/b3703fv/gated/releases/download/1-0-0/python-3-13-win-x64.zip" extract="./python">
+          <require type="python-package" name="docstring_parser" version="==0.18.0"/>
+          <require type="python-package" name="jedi" version="==0.20.0"/>
+          <require type="python-package" name="parso" version="==0.8.7"/>
+          <require type="python-package" name="igraph" version="&gt;=1,&lt;2"/>
+          <require type="python-package" name="scipy" version="&gt;=1,&lt;2"/>
+          <require type="python-package" name="numpy" version="&gt;=2,&lt;3"/>
+          <require type="python-package" name="pandas" version="&gt;=3,&lt;4"/>
+          <require type="python-package" name="scikit-learn" version="&gt;=1.9,&lt;1.10"/>
+          <require type="python-package" name="leidenalg" version="&gt;=0.12,&lt;0.13"/>
+          <require type="python-package" name="umap-learn" version="&gt;=0.5,&lt;0.6"/>
+      </require>
+      <macros extract="./macros" compat="1"/>
+      <statistics extract="./statistics" compat="1"/>
+      <info href="https://raw.githubusercontent.com/b3703fv/gated/refs/heads/master/.github/logs/1-0-0.changes" />
+  </version>
+  <version major="1" minor="0" patch="0" platform="posix" minimal="-" arch="x64">
+      <archive href="https://github.com/b3703fv/gated/releases/download/1-0-0/gated-1-0-0-posix-x64.zip" extract="."/>
+      <require type="package" name="python" major="3" minor="13" override_if_exist="false" href="https://github.com/b3703fv/gated/releases/download/1-0-0/python-3-13-posix-x64.zip" extract="./python">
+          <require type="python-package" name="docstring_parser" version="==0.18.0"/>
+          <require type="python-package" name="jedi" version="==0.20.0"/>
+          <require type="python-package" name="parso" version="==0.8.7"/>
+          <require type="python-package" name="igraph" version="&gt;=1,&lt;2"/>
+          <require type="python-package" name="scipy" version="&gt;=1,&lt;2"/>
+          <require type="python-package" name="numpy" version="&gt;=2,&lt;3"/>
+          <require type="python-package" name="pandas" version="&gt;=3,&lt;4"/>
+          <require type="python-package" name="scikit-learn" version="&gt;=1.9,&lt;1.10"/>
+          <require type="python-package" name="leidenalg" version="&gt;=0.12,&lt;0.13"/>
+          <require type="python-package" name="umap-learn" version="&gt;=0.5,&lt;0.6"/>
+      </require>
+      <macros extract="./macros" compat="1"/>
+      <statistics extract="./statistics" compat="1"/>
+      <info href="https://raw.githubusercontent.com/b3703fv/gated/refs/heads/master/.github/logs/1-0-0.changes" />
+  </version>
+</repository>

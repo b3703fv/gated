@@ -1,0 +1,50 @@
+<Styles x:Class="gated.Theme"
+        xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Styles.Resources>
+        <ResourceDictionary>
+
+            <ResourceDictionary.ThemeDictionaries>
+                <ResourceInclude x:Key="Default" Source="avares://gated/Styles/Themes/Light.axaml" />
+                <ResourceInclude x:Key="Dark" Source="avares://gated/Styles/Themes/Dark.axaml" /> <!-- themes -->
+                <ResourceInclude x:Key="Light" Source="avares://gated/Styles/Themes/Light.axaml" />
+            </ResourceDictionary.ThemeDictionaries>
+
+            <ResourceDictionary.MergedDictionaries>
+                <!-- shared components -->
+                <ResourceInclude Source="avares://gated/Styles/Icons/Icons.axaml" /> <!-- icons -->
+                <ResourceInclude Source="avares://gated/Styles/Locales/English.axaml" /> <!-- locales -->
+
+                <!-- core styling components based on the tokens included above -->
+                <ResourceInclude Source="avares://gated/Styles/TextBlock.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/Window.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/Popup.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/Menu.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/MenuFlyoutPresenter.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/PathIcon.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/ScrollViewer.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/GridSplitter.axaml"/>
+                <ResourceInclude Source="avares://gated/Styles/Adorner.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/Button.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/Combo.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/Textbox.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/CheckBox.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/Radio.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/ToogleButton.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/Expander.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/DataGrid.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/ProgressBar.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/ButtonSpinner.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/NumericUpDown.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/ContextMenu.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/Listbox.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/Converters.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/ColorPicker.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/ColorPreviewer.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/ColorSlider.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/ColorSpectrum.axaml" />
+                <ResourceInclude Source="avares://gated/Styles/ColorView.axaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Styles.Resources>
+</Styles>

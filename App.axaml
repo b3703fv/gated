@@ -1,0 +1,20 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="gated.App"
+             xmlns:local="using:gated"
+             RequestedThemeVariant="Dark"
+             Name="Gated">
+
+    <Application.Styles>
+        <FluentTheme />
+        <local:Theme Locale="en-us" />
+        <StyleInclude Source="avares://AvaloniaEdit/Themes/Fluent/AvaloniaEdit.xaml" />
+    </Application.Styles>
+
+    <NativeMenu.Menu>
+        <NativeMenu>
+            <NativeMenuItem Header="About Gated ..." />
+            <NativeMenuItem Header="Preferences ..." />
+        </NativeMenu>
+    </NativeMenu.Menu>
+</Application>

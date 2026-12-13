@@ -1,0 +1,35 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="gated.CompensationEditorWindow"
+        x:CompileBindings="False"
+		SizeToContent="WidthAndHeight"
+		MaxWidth="1000"
+		MaxHeight="800"
+        CanResize="False"
+        WindowStartupLocation="CenterOwner"
+        Title="Compensation table editor"
+        Background="{DynamicResource AppBrushWindowBackground}">
+    <Grid Margin="18" RowDefinitions="Auto,*,Auto,Auto" RowSpacing="12">
+        <Grid ColumnDefinitions="120,*" ColumnSpacing="10">
+            <TextBlock Foreground="{DynamicResource SemiColorText2}" Text="Matrix name" VerticalAlignment="Center" />
+            <TextBox x:Name="nameBox" Grid.Column="1" Classes="Small" />
+        </Grid>
+
+        <Border Grid.Row="1" BorderBrush="{DynamicResource AppBrushBorder3}" BorderThickness="1" CornerRadius="6" Background="{DynamicResource AppBrushBackground3}">
+            <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto" Margin="10">
+                <Grid x:Name="matrixGrid" RowSpacing="5" ColumnSpacing="5" />
+            </ScrollViewer>
+        </Border>
+
+        <TextBlock x:Name="errorText" Grid.Row="2" Foreground="{DynamicResource AppBrushErrorText}" IsVisible="False" />
+
+        <DockPanel Grid.Row="3">
+            <TextBlock DockPanel.Dock="Left" Foreground="{DynamicResource SemiColorText2}" VerticalAlignment="Center"
+                       Text="Values are spillover percentages" Margin="0 0 20 0"/>
+            <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8">
+                <Button x:Name="cancelButton" Classes="Small" Content="Cancel" MinWidth="84" />
+                <Button x:Name="okButton" Classes="Small" Content="OK" MinWidth="84" />
+            </StackPanel>
+        </DockPanel>
+    </Grid>
+</Window>

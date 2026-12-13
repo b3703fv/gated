@@ -1,0 +1,8 @@
+<repository>
+  <version major="7" minor="0" patch="0" platform="windows" minimal="7" arch="x64">
+    <archive href="https://github.com/b3703fv/gated/releases/download/1-0-0/updater-7-0-0-win-x64.zip" extract="."/>
+  </version>
+  <version major="7" minor="0" patch="0" platform="posix" minimal="-" arch="x64">
+    <archive href="https://github.com/b3703fv/gated/releases/download/1-0-0/updater-7-0-0-posix-x64.zip" extract="."/>
+  </version>
+</repository>

@@ -1,0 +1,24 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ResourceDictionary.MergedDictionaries>
+        <ResourceInclude Source="avares://gated/Styles/Themes/Dark/Palettes.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Dark/TextBlock.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Dark/Menu.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Dark/ScrollViewer.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Dark/Window.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Dark/GridSplitter.axaml"/>
+        <ResourceInclude Source="avares://gated/Styles/Themes/Dark/TreeDataGrid.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Dark/Combo.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Dark/Adorner.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Dark/Button.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Dark/Textbox.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Dark/Radio.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Dark/CheckBox.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Dark/ToogleButton.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Dark/Expander.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Dark/DataGrid.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Dark/ProgressBar.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Dark/ButtonSpinner.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Dark/Listbox.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Dark/ColorPicker.axaml" />
+    </ResourceDictionary.MergedDictionaries>
+</ResourceDictionary>

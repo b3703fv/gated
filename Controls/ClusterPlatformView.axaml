@@ -1,0 +1,74 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:controls="clr-namespace:gated.Controls"
+             xmlns:platforms="clr-namespace:gated.ViewModels.Platforms"
+             x:Class="gated.Controls.ClusterPlatformView"
+             x:DataType="platforms:ClusterPlatformEditorViewModel">
+  <ScrollViewer HorizontalScrollBarVisibility="Disabled">
+    <StackPanel Width="750" MaxWidth="750" HorizontalAlignment="Center" Margin="24" Spacing="14">
+      <TextBlock FontWeight="Bold" Text="{Binding KindName}" />
+      <TextBlock Text="{Binding KindDescription}" TextWrapping="Wrap" />
+      <TextBlock Text="Group" />
+      <ComboBox Classes="Small" MinWidth="220" HorizontalAlignment="Left" ItemsSource="{Binding Groups}"
+                SelectedItem="{Binding SelectedGroup, Mode=TwoWay}" IsEnabled="{Binding IsEditable}">
+        <ComboBox.ItemTemplate><DataTemplate><TextBlock Text="{Binding Name}" /></DataTemplate></ComboBox.ItemTemplate>
+      </ComboBox>
+      <Grid ColumnDefinitions="*,*" ColumnSpacing="16">
+        <Border Height="280" Padding="6" Background="{DynamicResource AppBrushBackground3}" CornerRadius="8" ClipToBounds="True">
+          <ScrollViewer HorizontalScrollBarVisibility="Disabled">
+            <controls:PopulationSelectionTreeView Header="Group populations" Nodes="{Binding Platform.Populations}"
+                SelectionChangedCommand="{Binding PopulationChangedCommand}" IsReadOnly="{Binding IsReadOnly}" />
+          </ScrollViewer>
+        </Border>
+        <Border Grid.Column="1" Height="280" CornerRadius="8" Background="{DynamicResource AppBrushBackground3}" ClipToBounds="True">
+          <DataGrid Classes="ControlSampleGrid" ItemsSource="{Binding Platform.Features}" AutoGenerateColumns="False"
+                    IsEnabled="{Binding IsEditable}">
+            <DataGrid.Columns>
+              <DataGridCheckBoxColumn Width="Auto" Binding="{Binding IsSelected, Mode=TwoWay}" CanUserResize="False" />
+              <DataGridTextColumn Header="Feature" Width="Auto" Binding="{Binding ChannelName}" IsReadOnly="True" />
+              <DataGridTextColumn Header="Label" Width="Auto" Binding="{Binding Label}" IsReadOnly="True" />
+              <DataGridTextColumn Header="Type" Width="Auto" Binding="{Binding FeatureType}" IsReadOnly="True" />
+            </DataGrid.Columns>
+          </DataGrid>
+        </Border>
+      </Grid>
+      <Expander Header="Aggregation options" IsExpanded="True" IsEnabled="{Binding IsEditable}">
+        <Grid ColumnDefinitions="*,*" RowDefinitions="Auto,Auto" ColumnSpacing="20" RowSpacing="10" Margin="0,10,0,6">
+          <StackPanel Spacing="6">
+            <TextBlock Text="Aggregate" />
+            <ComboBox Classes="Small" ItemsSource="{Binding AggregationChoices}" SelectedIndex="{Binding AggregationIndex, Mode=TwoWay}"
+                      ToolTip.Tip="Geometric mean is unavailable for populations with negative values." />
+          </StackPanel>
+          <StackPanel Grid.Column="1" Spacing="6">
+            <TextBlock Text="Heatmap palette" />
+            <ComboBox Classes="Small" ItemsSource="{Binding PaletteChoices}" SelectedItem="{Binding SelectedPalette, Mode=TwoWay}">
+              <ComboBox.ItemTemplate>
+                <DataTemplate>
+                  <StackPanel Orientation="Horizontal" Spacing="8">
+                    <controls:ColorMapPreview ColorMap="{Binding}" Width="55" Height="12" />
+                    <TextBlock Text="{Binding Name}" />
+                  </StackPanel>
+                </DataTemplate>
+              </ComboBox.ItemTemplate>
+            </ComboBox>
+          </StackPanel>
+          <CheckBox Grid.Row="1" Content="Use log scale" IsChecked="{Binding UseLogScale}"
+                    ToolTip.Tip="Applies signed log10(1 + |value|) to aggregates." />
+          <CheckBox Grid.Row="1" Grid.Column="1" Content="Normalize by feature" IsChecked="{Binding NormalizeByFeature}"
+                    ToolTip.Tip="Scales each column independently to 0–1." />
+        </Grid>
+      </Expander>
+      <TextBlock IsVisible="{Binding HasWarning}" Text="{Binding Platform.WarningText}" TextWrapping="Wrap" />
+      <ProgressBar IsVisible="{Binding Platform.IsRunning}" IsIndeterminate="True" />
+      <TextBlock IsVisible="{Binding Platform.IsRunning}" Text="{Binding Platform.ProgressText}" />
+      <StackPanel Orientation="Horizontal" Spacing="10">
+        <Button Classes="Small" Content="{Binding RunCaption}" Command="{Binding RunCommand}" />
+        <Button Classes="Small" Content="Stop" Command="{Binding CancelCommand}" IsVisible="{Binding Platform.IsRunning}" />
+      </StackPanel>
+      <ScrollViewer MaxHeight="500" HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto" IsVisible="{Binding HasHeatmap}">
+        <controls:ClusterHeatmapView Document="{Binding PlotDocument}" TextElement.FontFamily="{DynamicResource SemiFontFamilyRegular}"
+                                    TextElement.FontSize="{DynamicResource SemiFontSizeRegular}" />
+      </ScrollViewer>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>

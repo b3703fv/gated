@@ -1,0 +1,18 @@
+Release 1.0.0
+
+Gated is a free, light-weight and elegant analyser and visualizer of FCS data. It is a cross-platform application with supports of:
+
+- Management of FCS samples into groupings and workspace.
+- Spillover compensation
+- Hierarchial gating
+- Common statistical analysis of sub-populations
+- Plotting and visual style customization
+- Data normalization, integration and dimensionality reduction built-in
+- Layout editor for graphics export
+- Automation, macro, and scripting
+- Deep integration and access to Python backend through scripting engine
+- Spectral unmixing
+- Isotope labeled mass cytometry
+- Embedded data package format for reproducible analysis and sharing
+
+Gated is licensed under GNU GPLv3. This program is distributed in the hope that it will be useful, but without any warranty; without even the implied warranty of merchantability or fitness for a particular purpose. See the GNU General Public License for more details.

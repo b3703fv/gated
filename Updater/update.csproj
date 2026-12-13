@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <TargetFramework>net10.0</TargetFramework>
+        <AssemblyName>update</AssemblyName>
+        <Nullable>enable</Nullable>
+        <RuntimeIdentifiers>win-x64;osx-x64;osx-arm64;linux-x64</RuntimeIdentifiers>
+        <SelfContained>true</SelfContained>
+        <PublishSingleFile>true</PublishSingleFile>
+        <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+        <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+        <Version>7.0.0</Version>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Compile Include="..\Shared\PlatformSupport.cs" Link="Shared\PlatformSupport.cs" />
+        <PackageReference Include="Avalonia" Version="12.1.0" />
+        <PackageReference Include="Avalonia.Desktop" Version="12.1.0" />
+        <PackageReference Include="Avalonia.Themes.Fluent" Version="12.1.0" />
+        <PackageReference Include="Avalonia.Fonts.Inter" Version="12.1.0" />
+        <PackageReference Include="Tmds.DBus.Protocol" Version="0.94.2" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <AvaloniaResource Include="..\Fonts\roboto-bi.ttf" Link="Fonts\roboto-bi.ttf"/>
+        <AvaloniaResource Include="..\Fonts\roboto-bn.ttf" Link="Fonts\roboto-bn.ttf"/>
+        <AvaloniaResource Include="..\Fonts\roboto-i.ttf" Link="Fonts\roboto-i.ttf"/>
+        <AvaloniaResource Include="..\Fonts\roboto-n.ttf" Link="Fonts\roboto-n.ttf"/>
+        <AvaloniaResource Include="..\Fonts\roboto-ti.ttf" Link="Fonts\roboto-ti.ttf"/>
+        <AvaloniaResource Include="..\Fonts\roboto-tn.ttf" Link="Fonts\roboto-tn.ttf"/>
+        <AvaloniaResource Include="..\Fonts\plex-mono-bi.ttf" Link="Fonts\plex-mono-bi.ttf"/>
+        <AvaloniaResource Include="..\Fonts\plex-mono-bn.ttf" Link="Fonts\plex-mono-bn.ttf"/>
+        <AvaloniaResource Include="..\Fonts\plex-mono-i.ttf" Link="Fonts\plex-mono-i.ttf"/>
+        <AvaloniaResource Include="..\Fonts\plex-mono-n.ttf" Link="Fonts\plex-mono-n.ttf"/>
+    </ItemGroup>
+</Project>

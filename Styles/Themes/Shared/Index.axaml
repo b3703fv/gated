@@ -1,0 +1,24 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" 
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ResourceDictionary.MergedDictionaries>
+        <ResourceInclude Source="avares://gated/Styles/Themes/Shared/Menu.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Shared/ScrollViewer.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Shared/Window.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Shared/TextBlock.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Shared/TreeDataGrid.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Shared/Combo.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Shared/Adorner.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Shared/Button.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Shared/Textbox.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Shared/Radio.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Shared/CheckBox.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Shared/ToogleButton.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Shared/Expander.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Shared/DataGrid.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Shared/ProgressBar.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Shared/NumericUpDown.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Shared/ButtonSpinner.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Shared/Listbox.axaml" />
+        <ResourceInclude Source="avares://gated/Styles/Themes/Shared/ColorPicker.axaml" />
+    </ResourceDictionary.MergedDictionaries>
+</ResourceDictionary>
