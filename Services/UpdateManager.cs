@@ -17,8 +17,8 @@ namespace gated.Services;
 
 public sealed class UpdateManager
 {
-    public const string VersionsUrl = "https://raw.githubusercontent.com/b3703fv/gated/refs/heads/master/.github/versions";
-    public const string UpdaterManifestUrl = "https://raw.githubusercontent.com/b3703fv/gated/refs/heads/master/.github/updater";
+    public const string VersionsUrl = "https://raw.githubusercontent.com/b3703fv/gated/refs/heads/main/.github/versions";
+    public const string UpdaterManifestUrl = "https://raw.githubusercontent.com/b3703fv/gated/refs/heads/main/.github/updater";
     public const string DisabledUpdaterMessage = "Update service is disabled in MSIX distribution. \nYou should use Microsoft Store to check for updates";
 #if DISABLE_UPDATER || MSIX
     public static bool IsUpdaterDisabled { get; } = true;

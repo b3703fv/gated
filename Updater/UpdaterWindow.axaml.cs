@@ -23,7 +23,7 @@ namespace gated.Updater;
 
 public sealed partial class UpdaterWindow : Window
 {
-    private const string default_versions_url = "https://raw.githubusercontent.com/b3703fv/gated/refs/heads/master/.github/versions";
+    private const string default_versions_url = "https://raw.githubusercontent.com/b3703fv/gated/refs/heads/main/.github/versions";
     private const string managed_installation_message = "Your installation seems to be per-machine or managed through system package manager. You should update the package from where you installed (e.g. Microsoft Store or App Store).";
     private static readonly HttpClient http_client = new() { Timeout = TimeSpan.FromSeconds(30) };
 
